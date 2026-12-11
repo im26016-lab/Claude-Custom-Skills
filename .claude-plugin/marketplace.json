@@ -1,0 +1,19 @@
+
+{
+  "name": "claude-custom-skills",
+  "owner": {
+    "name": "im26016-lab"
+  },
+  "metadata": {
+    "description": "Custom Claude AI Skill Library",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "custom-skills",
+      "source": "./plugins/custom-skills",
+      "description": "Custom skills for content creation, business, education and automation",
+      "version": "1.0.0"
+    }
+  ]
+}
