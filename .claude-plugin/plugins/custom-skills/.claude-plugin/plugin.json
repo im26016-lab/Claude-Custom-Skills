@@ -1,0 +1,9 @@
+
+{
+  "name": "custom-skills",
+  "version": "1.0.0",
+  "description": "Custom Claude skills for animation, video editing, graphic design, social media management and education.",
+  "author": {
+    "name": "im26016-lab"
+  }
+}
